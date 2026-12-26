@@ -10,3 +10,5 @@ env/
 Thumbs.db
 .vscode/
 .idea/
+models/
+kaggle_dataset/
